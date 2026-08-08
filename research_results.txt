@@ -1,0 +1,1 @@
+LangChain is a framework for building AI applications. A vector database is a database that stores vector embeddings. Retrieval Augmented Generation is a technique used in natural language processing.
